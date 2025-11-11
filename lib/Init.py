@@ -11,7 +11,7 @@ from lib.utils import IO
 # noinspection PyProtectedMember
 class Init:
     PROJECT_NAME = "MuAT"
-    BIN_PATH = "../bin"
+    BIN_PATH = "./bin"
     data: Dict[str, dict]
     _ini_file_name: Path
 
